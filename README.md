@@ -131,7 +131,7 @@ Antes de iniciar asegúrate de tener instalado:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/sige-backend.git
+git clone https://github.com/fernandodanters0/Sistema_Gestion_Ciudadana_San_Martin_de_las_Piramides_v1.git
 cd sige-backend
 ```
 
